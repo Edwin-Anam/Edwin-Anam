@@ -1,16 +1,13 @@
-## Hi there 👋
+# Edwin Anam
 
-<!--
-**Edwin-Anam/Edwin-Anam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught software developer building practical tools for community participation and mobility.
 
-Here are some ideas to get you started:
+## Project milestone: Rarieda Voice
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Rarieda Voice** is a deployed community opinion-poll platform featuring Google sign-in, ward-linked MP and MCA ballots, live analytics, moderated discussion and bot protection.
+
+[Visit Rarieda Voice](https://rarieda-voice-polls.fabledbrownie8.chatgpt.site/)
+
+Built with **TypeScript, React, Cloudflare Workers/D1 and Neon Auth**.
+
+Validation includes **597 automated security assertions** and **72 competing submissions in isolated concurrency tests**. These checks are not a production capacity certification. Opening-day live voting verification remains pending as of 6 December 2026.
